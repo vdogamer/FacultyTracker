@@ -15,6 +15,7 @@ This project documents my progress in building a basic web-and-database applicat
 - Improve SQL querying and database design skills
 - Add validation, search, filtering, and reporting
 - Document progress for professional development and performance review evidence
+- Datastar will be introduced after the standard MVC and CRUD foundations are working, so I can compare traditional full-page ASP.NET Core MVC workflows with modern server-driven UI enhancements.
 
 ## Business Scenario
 
