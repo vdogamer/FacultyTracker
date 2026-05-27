@@ -57,3 +57,20 @@ Phase 0: GitHub repository setup.
 ## Notes
 
 This project uses sample training data only.
+
+## Datastar Progressive Enhancement
+
+FacultyTracker will evaluate Datastar as a lightweight server-driven UI enhancement layer.
+
+The project will follow this rule:
+
+> Standard ASP.NET Core MVC first. Datastar enhancement second.
+
+Planned Datastar use cases:
+
+- Live faculty search
+- Active/inactive status toggle
+- Refreshable reporting cards
+- Server-driven success/error messages
+
+Datastar will not replace the core MVC learning path. It will be introduced only after the related MVC workflow works normally.
